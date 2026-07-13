@@ -2,5 +2,5 @@
   "db_host": "localhost",
   "db_port": 3306,
   "db_user": "root",
-  "db_password": "PASSWORD_INCORRECTO"
+  "db_password": "password_seguro123"
 }
